@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Демо-окно</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: #2b2b2b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+  }
+
+  .window {
+    width: 520px;
+    background: #3a3a3a;
+    color: #eee;
+    border-radius: 8px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+    padding: 20px;
+  }
+
+  .title {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  .content {
+    line-height: 1.5;
+    font-size: 14px;
+  }
+
+  .buttons {
+    margin-top: 20px;
+    text-align: right;
+  }
+
+  button {
+    padding: 6px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 10px;
+  }
+
+  .ok {
+    background: #4caf50;
+    color: black;
+  }
+
+  .cancel {
+    background: #f44336;
+    color: black;
+  }
+</style>
+</head>
+<body>
+
+<div class="window">
+  <div class="title">ОБНАРУЖЕН ВИРУС!</div>
+
+  <div class="content">
+    Здравствуйте, я — Албанский компьютерный вирус.<br><br>
+
+    Но из-за плохого развития технологий в моей стране, к сожалению,
+    я не могу навредить вашему компьютеру.<br><br>
+
+    Пожалуйста, удалите важные файлы и папки сами вручную,
+    и отправьте меня по почте своим друзьям.<br><br>
+
+    Спасибо за сотрудничество!<br>
+    Всего хорошего, ваш Албанский вирус.
+  </div>
+
+  <div class="buttons">
+    <button class="ok" onclick="alert('Демо: кнопка OK')">OK</button>
+    <button class="cancel" onclick="alert('Демо: отмена')">Отмена</button>
+  </div>
+</div>
+
+</body>
+</html>
